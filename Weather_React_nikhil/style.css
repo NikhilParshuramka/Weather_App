@@ -1,0 +1,195 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-image 0.8s ease-in-out, background 0.5s;
+}
+
+/* Container */
+.app-main {
+  background: #ffffffcc;
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  width: 400px;
+  text-align: center;
+  position: relative;
+}
+
+/* Header */
+.header h2 {
+  font-size: 26px;
+  color: #2a5298;
+  margin-bottom: 5px;
+}
+
+.header p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+/* Dark Mode Button */
+.dark-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #444;
+}
+
+.dark-mode .dark-btn {
+  color: #ffd369;
+}
+
+/* Search */
+.searchInputBox {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  padding: 10px 15px;
+  border: 2px solid #2a5298;
+  border-radius: 25px 0 0 25px;
+  outline: none;
+  flex: 1;
+  font-size: 14px;
+}
+
+#search-btn {
+  background: #2a5298;
+  border: none;
+  padding: 12px 18px;
+  color: white;
+  border-radius: 0 25px 25px 0;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#search-btn:hover {
+  background: #1e3c72;
+}
+
+/* Weather Card */
+.weather-card {
+  background: linear-gradient(145deg, #f9f9f9, #e3eaf5);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  margin-top: 15px;
+  transition: 0.3s ease-in-out;
+}
+
+.weather-card.hidden {
+  display: none;
+}
+
+.location h3 {
+  font-size: 20px;
+  color: #1e3c72;
+}
+
+.location p {
+  font-size: 14px;
+  color: #555;
+}
+
+.temp h1 {
+  font-size: 48px;
+  color: #333;
+}
+
+.temp img {
+  width: 60px;
+  margin-top: 5px;
+}
+
+.extra-info {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #444;
+}
+
+.extra-info p {
+  margin: 6px 0;
+}
+
+.extra-info i {
+  color: #2a5298;
+  margin-right: 5px;
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #333;
+}
+
+footer strong {
+  color: #2a5298;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background: linear-gradient(135deg, #1e1e2f, #3a3a52);
+  color: #f0f0f0;
+}
+
+.dark-mode .app-main {
+  background: #2c2c44cc;
+  color: #f0f0f0;
+}
+
+.dark-mode .header h2 {
+  color: #ffd369;
+}
+
+.dark-mode .header p {
+  color: #bbb;
+}
+
+.dark-mode .input-box {
+  border: 2px solid #ffd369;
+  background: #222;
+  color: #f0f0f0;
+}
+
+.dark-mode #search-btn {
+  background: #ffd369;
+  color: #222;
+}
+
+.dark-mode .weather-card {
+  background: linear-gradient(145deg, #2a2a3d, #1e1e2f);
+  color: #f0f0f0;
+}
+
+.dark-mode .extra-info i {
+  color: #ffd369;
+}
+
+.dark-mode footer {
+  color: #aaa;
+}
+
+.dark-mode footer strong {
+  color: #ffd369;
+}
